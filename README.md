@@ -1,121 +1,106 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Hi%20There,%20I'm%20Asma%20Farwin&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cyber%20Security%20Undergraduate%20%7C%20Full%20Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
+# 👩‍💻 ASMA FARWIN
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=600&lines=Cyber+Security+Enthusiast+%F0%9F%94%90;BSc(Hons)+Undergrad+at+SLIIT+City+Uni;Always+Learning%2C+Always+Building" alt="Typing SVG" />
-</a>
+### `Cyber Security Undergraduate | Aspiring Security Professional`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Learning+Cyber+Security;Exploring+Network+Security;Building+My+Technical+Skills;Always+Learning+%F0%9F%94%90" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=asmafarwin&color=00ff41&style=flat-square)
 
 </div>
 
-<br/>
+---
 
-## 🧑‍💻 About Me
+## 🖥️ WHOAMI
 
-```yaml
-Name: Asma Farwin
-Role: Cyber Security Undergraduate
-University: SLIIT City Uni
-Degree: BSc(Hons) Cyber Security
-Location: Sri Lanka
+```bash
+asma@cyber:~$ whoami
+Cyber Security Undergraduate
+
+asma@cyber:~$ cat about.txt
+Passionate about Cyber Security,
+Technology and Software Development.
+
+Currently learning, exploring and
+building my technical skills.
 ```
 
-- 🔭 Currently studying **BSc(Hons) Cyber Security** at **SLIIT City Uni**
-- 💻 Building secure, real-world applications — from e-commerce platforms to desktop systems
-- 🌱 Currently leveling up in **Application & Network Security**
+- 🎓 BSc (Hons) Cyber Security – SLIIT City Uni
+- 🔐 Interested in Network Security & Application Security
+- 🐧 Exploring Linux and Kali Linux
+- 💻 Interested in software development
+- 🌱 Always learning something new
+- 🎯 Goal: Become a Cyber Security Professional
 
-<br/>
+---
 
-## 🛠️ Tech Stack & Tools
+## ⚙️ TECH STACK & TOOLS
+
+**Programming & Database**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Operating Systems & Security**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+
+---
+
+## 🔐 CYBER SECURITY INTERESTS
+
+- Network Security
+- Application Security
+- Ethical Hacking
+- Linux Administration
+- Vulnerability Assessment
+- Information Security
+
+---
+
+## 🚀 PROJECTS
+
+> Check out my repositories for academic projects, coding practice and technical experiments.
+
+---
+
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-**Languages**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=asmafarwin&show_icons=true&theme=chartreuse-dark&hide_border=true" />
 
-<img src="https://skillicons.dev/icons?i=cpp,cs,java,python,php,js,html,css&theme=dark" />
-
-<br/><br/>
-
-**Databases & Backend**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,nodejs&theme=dark" />
-<img src="https://img.shields.io/badge/-MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-
-<br/><br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,linux,bootstrap&theme=dark" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmafarwin&layout=compact&theme=chartreuse-dark&hide_border=true" />
 
 </div>
 
-<br/>
+---
 
-## 📊 GitHub Analytics
+## 🤝 CONNECT WITH ME
 
 <div align="center">
 
-<!-- STATS + LANGUAGES -->
-<table>
-<tr>
-<td align="center" width="50%">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/asmafarwin)
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=asmafarwin&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-
-</td>
-
-<td align="center" width="50%">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=asmafarwin&layout=compact&theme=radical&hide_border=true&langs_count=6" />
-
-</td>
-</tr>
-
-<!-- STREAK -->
-<tr>
-<td colspan="2" align="center">
-
-<img src="https://streak-stats.demolab.com?user=asmafarwin&theme=radical&hide_border=true" />
-
-</td>
-</tr>
-
-<!-- ACTIVITY GRAPH -->
-<tr>
-<td colspan="2" align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=asmafarwin&theme=react-dark&hide_border=true&area=true" />
-
-</td>
-</tr>
-
-</table>
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asmafarwin31@gmail.com)
 
 </div>
 
-## 🤝 Connect With Me
+---
 
 <div align="center">
 
-<a href="https://linkedin.com/in/asmafarwin" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:asmafarwin31@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://instagram.com/asma_farwin" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://fb.com/asma.farwin" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-</a>
+### `01000001 01010011 01001101 01000001`
 
-</div>
+**"Learn. Explore. Secure. Repeat."** 🔐
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%"/>
-
-<div align="center">
-  <i>© 2026 Asma Farwin | Cyber Security Undergraduate</i>
 </div>
